@@ -1,0 +1,19 @@
+:root{ --accent:#d33; --bg:#fafafa; --card:#fff }
+body{ font-family: Inter, Roboto, sans-serif; background:var(--bg); margin:0 }
+.app-container{ max-width:1100px; margin:18px auto; padding:12px }
+.nav{ display:flex; justify-content:space-between; align-items:center; padding:10px 0 }
+.nav a{ margin-left:12px }
+.card{ background:var(--card); padding:16px; border-radius:8px; box-shadow:0 6px 18px rgba(0,0,0,0.06); margin-bottom:16px }
+.builder .field-row{ display:flex; gap:8px; align-items:center; margin-bottom:8px }
+.field-row input, .field-row select{ padding:6px; }
+.btn{ padding:6px 10px; border:none; background:#eee; border-radius:6px; cursor:pointer }
+.btn.primary{ background:var(--accent); color:#fff }
+.btn.small{ padding:4px 8px; font-size:13px }
+.btn.danger{ background:#e45858; color:#fff }
+.dynamic-form .field{ margin-bottom:10px }
+.dynamic-form input, .dynamic-form textarea, .dynamic-form select{ width:100%; padding:8px }
+.table{ width:100% }
+table{ width:100%; border-collapse:collapse }
+th, td{ text-align:left; padding:8px; border-bottom:1px solid #eee }
+.search-row{ margin-bottom:12px }
+.footer{ text-align:center; margin-top:24px; opacity:0.7 }
